@@ -1,0 +1,4 @@
+-r requirements.txt
+peft>=0.14.0
+trl>=0.13.0
+wandb>=0.19.0

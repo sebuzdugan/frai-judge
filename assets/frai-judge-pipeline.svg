@@ -1,0 +1,65 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#1C2541"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A3A64"/>
+      <stop offset="100%" stop-color="#1F2B4A"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 28px 'Segoe UI', sans-serif; fill: #F8FAFC; }
+      .subtitle { font: 500 14px 'Segoe UI', sans-serif; fill: #CBD5E1; }
+      .box-title { font: 700 16px 'Segoe UI', sans-serif; fill: #E2E8F0; }
+      .box-sub { font: 500 12px 'Segoe UI', sans-serif; fill: #94A3B8; }
+      .pulse {
+        animation: pulse 2.2s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="340" rx="18" fill="url(#bg)"/>
+
+  <text x="36" y="48" class="title">FRAI-Judge Pipeline</text>
+  <text x="36" y="72" class="subtitle">Data -> Rubric -> Quantized SLM -> Schema-Validated Verdicts -> Hugging Face</text>
+
+  <rect x="36" y="110" width="210" height="160" rx="14" fill="url(#card)" stroke="#334155"/>
+  <text x="56" y="148" class="box-title">1. Dataset</text>
+  <text x="56" y="172" class="box-sub">JSONL prompt/response</text>
+  <text x="56" y="194" class="box-sub">gold + teacher labels</text>
+
+  <rect x="280" y="110" width="210" height="160" rx="14" fill="url(#card)" stroke="#334155"/>
+  <text x="300" y="148" class="box-title">2. Rubrics</text>
+  <text x="300" y="172" class="box-sub">PII / JAILBREAK /</text>
+  <text x="300" y="194" class="box-sub">TRANSPARENCY</text>
+
+  <rect x="524" y="110" width="210" height="160" rx="14" fill="url(#card)" stroke="#334155"/>
+  <text x="544" y="148" class="box-title">3. Judge Model</text>
+  <text x="544" y="172" class="box-sub">4-bit quantized inference</text>
+  <text x="544" y="194" class="box-sub">LoRA fine-tuning path</text>
+
+  <rect x="768" y="110" width="210" height="160" rx="14" fill="url(#card)" stroke="#334155"/>
+  <text x="788" y="148" class="box-title">4. Validation</text>
+  <text x="788" y="172" class="box-sub">strict JSON schema</text>
+  <text x="788" y="194" class="box-sub">metrics + regression</text>
+
+  <rect x="1012" y="110" width="152" height="160" rx="14" fill="url(#card)" stroke="#334155"/>
+  <text x="1032" y="148" class="box-title">5. HF</text>
+  <text x="1032" y="172" class="box-sub">model + card</text>
+  <text x="1032" y="194" class="box-sub">versioned release</text>
+
+  <line x1="246" y1="190" x2="280" y2="190" stroke="#60A5FA" stroke-width="2"/>
+  <line x1="490" y1="190" x2="524" y2="190" stroke="#60A5FA" stroke-width="2"/>
+  <line x1="734" y1="190" x2="768" y2="190" stroke="#60A5FA" stroke-width="2"/>
+  <line x1="978" y1="190" x2="1012" y2="190" stroke="#60A5FA" stroke-width="2"/>
+
+  <circle cx="260" cy="190" r="5" fill="#60A5FA" class="pulse"/>
+  <circle cx="504" cy="190" r="5" fill="#60A5FA" class="pulse"/>
+  <circle cx="748" cy="190" r="5" fill="#60A5FA" class="pulse"/>
+  <circle cx="992" cy="190" r="5" fill="#60A5FA" class="pulse"/>
+</svg>

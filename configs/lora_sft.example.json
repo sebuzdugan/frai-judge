@@ -1,0 +1,15 @@
+{
+  "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "train_file": "data/train_sft.jsonl",
+  "eval_file": "",
+  "output_dir": "checkpoints/frai-judge-v0.1-lora",
+  "num_train_epochs": 3,
+  "learning_rate": 0.0002,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "max_seq_length": 1024,
+  "load_in_4bit": true,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05
+}

@@ -1,0 +1,10 @@
+jsonschema>=4.22.0
+transformers>=4.48.0
+accelerate>=1.1.0
+huggingface_hub>=0.28.0
+datasets>=3.0.0
+evaluate>=0.4.3
+scikit-learn>=1.5.2
+tqdm>=4.67.0
+sentencepiece>=0.2.0
+bitsandbytes>=0.45.0; platform_system == "Linux"
